@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Satbayev University Esports</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Satbayev University Esports</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & Schedule</a></li>
+            <li><a href="roster.html">Roster & Media</a></li>
+            <li><a href="join.html">Join Tryouts</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="themeToggle" class="theme-btn" aria-pressed="false">Dark Mode</button>
+      </div>
+    </header>
+    <main id="main-content" class="site-main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div>
+            <p class="eyebrow">Satbayev University &middot; Almaty</p>
+            <h1>Satbayev University Esports Hub</h1>
+            <p class="lead">
+              Student-run CS2, Dota 2, and Valorant divisions focused on structured scrims,
+              clear callouts, and balanced exam-week schedules.
+            </p>
+            <div class="hero-actions">
+              <a class="cta-btn" href="join.html">Apply for Tryouts</a>
+              <a class="secondary-link" href="roster.html">Explore Roster &amp; Media &rarr;</a>
+            </div>
+          </div>
+          <figure class="hero-card">
+            <img src="images/bootcamp-room.svg" alt="Satbayev University Esports bootcamp training room" class="hero-img" />
+            <figcaption>Seed Hue 118 and Accent 159 campus esports identity.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Why Join Satbayev University Esports</h2>
+          <div class="grid-3">
+            <article class="card">
+              <h3>Why Join</h3>
+              <p>Represent Satbayev University in student cups with VOD reviews and captain feedback.</p>
+            </article>
+            <article class="card">
+              <h3>What Happens</h3>
+              <p>Weekly map prep, draft practice, and best-of-three scrims across three divisions.</p>
+            </article>
+            <article class="card">
+              <h3>When &amp; Where</h3>
+              <p>Evening sessions Tue&ndash;Sat, timed around Almaty lectures and GUK714 club hours.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Quick Practice Hour Estimator (W10 JS Basics)</h2>
+          <div class="card calc-box">
+            <div class="grid-2">
+              <div class="field">
+                <label for="calcScrims">Scrim blocks per week</label>
+                <input id="calcScrims" type="number" min="0" max="14" value="3" />
+              </div>
+              <div class="field">
+                <label for="calcHoursPerBlock">Hours per block</label>
+                <input id="calcHoursPerBlock" type="number" min="1" max="6" step="0.5" value="2.5" />
+              </div>
+            </div>
+            <button type="button" id="calcHoursBtn" class="follow-btn">Calculate Weekly Load</button>
+            <p id="calcOutput" class="status-text" aria-live="polite">Estimated weekly load: 7.5 hours.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Satbayev University Esports Hub &middot; Almaty, Kazakhstan &middot; Room GUK714</p>
+        <p class="watermark">CSE6624 | Nurdaulet Abdulla | ID-46 | niche-4</p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

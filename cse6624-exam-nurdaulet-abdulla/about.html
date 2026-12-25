@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About & Schedule | Satbayev University Esports</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Satbayev University Esports</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page" class="is-current">About & Schedule</a></li>
+            <li><a href="roster.html">Roster & Media</a></li>
+            <li><a href="join.html">Join Tryouts</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="themeToggle" class="theme-btn" aria-pressed="false">Dark Mode</button>
+      </div>
+    </header>
+    <main id="main-content" class="site-main">
+      <section class="section">
+        <div class="container">
+          <div class="page-head">
+            <h1>About Satbayev University Esports &amp; Schedule</h1>
+            <a class="secondary-link" href="join.html">Sign up for tryouts &rarr;</a>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h2>Our Student Club Story</h2>
+              <p>
+                Satbayev University Esports brings together student competitors who want organized
+                teamwork, calm comms, and steady growth across university tournaments in Kazakhstan.
+              </p>
+              <ul class="clean-list">
+                <li><strong>Academy &amp; Varsity tiers:</strong> Space for dedicated grinders and sub players.</li>
+                <li><strong>Respectful comms:</strong> Short callouts and constructive post-match notes.</li>
+                <li><strong>Academic balance:</strong> Scrims pause during finals and lab deadlines.</li>
+              </ul>
+              <h3>Tryout Steps</h3>
+              <ol class="ordered-list">
+                <li>Check the division schedule table.</li>
+                <li>Submit your @satbayev.university application.</li>
+                <li>Play one placement scrim with the captains.</li>
+              </ol>
+            </article>
+
+            <section class="card" aria-labelledby="schedule-heading">
+              <h2 id="schedule-heading">Weekly Club Schedule</h2>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Day &amp; Time</th>
+                      <th scope="col">Division</th>
+                      <th scope="col">Activity</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Tue &amp; Thu, 19:00</td>
+                      <td>CS2</td>
+                      <td>Tactical Scrims &amp; Smokes</td>
+                    </tr>
+                    <tr>
+                      <td>Wed &amp; Fri, 19:30</td>
+                      <td>Dota 2</td>
+                      <td>Draft Practice &amp; BO3 Scrims</td>
+                    </tr>
+                    <tr>
+                      <td>Sat, 16:00</td>
+                      <td>Valorant</td>
+                      <td>Student Cup &amp; Open Tryouts</td>
+                    </tr>
+                    <tr>
+                      <td>Sun, 18:00</td>
+                      <td>All</td>
+                      <td>VOD Review &amp; Warmup</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <section class="section" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Club FAQ (W14/W15 Accordion)</h2>
+            <div class="stack">
+              <article class="card">
+                <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq1">
+                  Do I need to be in Varsity to join?
+                </button>
+                <p id="faq1" class="faq-panel" hidden>
+                  No. Academy and sub squads welcome students building tournament experience.
+                </p>
+              </article>
+              <article class="card">
+                <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq2">
+                  Where is data saved on this exam site?
+                </button>
+                <p id="faq2" class="faq-panel" hidden>
+                  Roster items load from local data/roster.json (with a JS fallback), and followed players or tryout drafts stay in browser localStorage.
+                </p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Satbayev University Esports Hub &middot; Almaty, Kazakhstan &middot; Room GUK714</p>
+        <p class="watermark">CSE6624 | Nurdaulet Abdulla | ID-46 | niche-4</p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

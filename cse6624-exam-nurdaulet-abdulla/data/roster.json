@@ -1,0 +1,46 @@
+[
+  {
+    "id": "bekzat-igl",
+    "name": "Bekzat Bolat",
+    "nickname": "legenda3256",
+    "division": "CS2",
+    "role": "In-Game Leader (IGL)",
+    "rank": "FACEIT Level 10 \u00b7 2,450 ELO",
+    "image": "images/beka.jpeg",
+    "alt": "Counter-Strike 2 crosshair emblem for Satbayev Wolves",
+    "bio": "Calls mid-round rotations and utility setups for the CS2 varsity lineup."
+  },
+  {
+    "id": "amir-awp",
+    "name": "Amir Zhamalov",
+    "nickname": "amortbtw",
+    "division": "CS2",
+    "role": "Primary AWPer",
+    "rank": "FACEIT Level 10 \u00b7 2,310 ELO",
+    "image": "images/amir.jpeg",
+    "alt": "Esports training room monitors illustration",
+    "bio": "Anchors Mirage and Inferno sites; MVP of the 2026 Almaty Inter-Uni Cup."
+  },
+  {
+    "id": "sultan-mid",
+    "name": "Sultan Abdi",
+    "nickname": "sul1a",
+    "division": "Dota 2",
+    "role": "Midlaner (Pos 2)",
+    "rank": "Immortal \u00b7 Rank 1,800 EU",
+    "image": "images/sultan.jpeg",
+    "alt": "Dota 2 lane emblem in team green colors",
+    "bio": "Tempo-setting midlaner specializing in Puck, Ember Spirit, and Storm Spirit."
+  },
+  {
+    "id": "akezhan-duelist",
+    "name": "Akezhan Oser",
+    "nickname": "geniusbtw",
+    "division": "Valorant",
+    "role": "Entry Duelist",
+    "rank": "Immortal 3",
+    "image": "images/akezh.jpeg",
+    "alt": "Valorant tactical V emblem in green and mint",
+    "bio": "Leads site entries on Jett and Raze during Kazakhstan Student League matches."
+  }
+]

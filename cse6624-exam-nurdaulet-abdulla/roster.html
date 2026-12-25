@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roster & Media | Satbayev University Esports</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Satbayev University Esports</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & Schedule</a></li>
+            <li><a href="roster.html" aria-current="page" class="is-current">Roster & Media</a></li>
+            <li><a href="join.html">Join Tryouts</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="themeToggle" class="theme-btn" aria-pressed="false">Dark Mode</button>
+      </div>
+    </header>
+    <main id="main-content" class="site-main">
+      <section class="section">
+        <div class="container">
+          <div class="page-head">
+            <div>
+              <h1>Active Roster &amp; Division Media</h1>
+              <p class="muted">Filter players by division, search by name, and save favorites in localStorage.</p>
+            </div>
+            <p class="follow-counter" aria-live="polite">
+              Following: <strong id="followCount">0</strong>
+            </p>
+          </div>
+
+          <div class="grid-3 media-strip">
+            <figure class="card media-card">
+              <img src="images/cs2-squad.svg" alt="Counter-Strike 2 squad emblem" class="media-img" />
+              <figcaption>CS2 &mdash; Mirage &amp; Inferno tactical defaults.</figcaption>
+            </figure>
+            <figure class="card media-card">
+              <img src="images/dota-squad.svg" alt="Dota 2 squad emblem" class="media-img" />
+              <figcaption>Dota 2 &mdash; Lane assignments and objective timing.</figcaption>
+            </figure>
+            <figure class="card media-card">
+              <img src="images/valorant-squad.svg" alt="Valorant squad emblem" class="media-img" />
+              <figcaption>Valorant &mdash; Execute drills and retake protocols.</figcaption>
+            </figure>
+          </div>
+
+          <div class="toolbar">
+            <div class="filter-bar" role="group" aria-label="Filter roster by division">
+              <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+              <button type="button" class="filter-btn" data-filter="CS2">CS2</button>
+              <button type="button" class="filter-btn" data-filter="Dota 2">Dota 2</button>
+              <button type="button" class="filter-btn" data-filter="Valorant">Valorant</button>
+              <button type="button" class="filter-btn" data-filter="following">Following</button>
+            </div>
+            <div class="search-wrap">
+              <label for="rosterSearch" class="sr-only">Search player by name or role</label>
+              <input id="rosterSearch" type="search" placeholder="Search player or role..." />
+            </div>
+          </div>
+
+          <p id="rosterSourceNote" class="muted small-note" aria-live="polite"></p>
+          <div id="rosterGrid" class="grid-3" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Satbayev University Esports Hub &middot; Almaty, Kazakhstan &middot; Room GUK714</p>
+        <p class="watermark">CSE6624 | Nurdaulet Abdulla | ID-46 | niche-4</p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
